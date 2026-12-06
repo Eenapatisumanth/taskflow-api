@@ -30,7 +30,7 @@ Data model: `User ─< Membership >─ Project ─< Task`. A membership carries 
 
 ```bash
 git clone https://github.com/Eenapatisumanth/taskflow-api.git
-cd taskflow-api/taskflow-api
+cd taskflow-api
 
 docker compose up --build          # API on http://localhost:8000/docs, Postgres included
 ```
