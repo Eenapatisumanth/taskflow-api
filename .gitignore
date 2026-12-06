@@ -7,3 +7,4 @@ venv/
 *.egg-info/
 .env
 .DS_Store
+*.db
